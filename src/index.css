@@ -10,7 +10,7 @@
     align-items: center;
 }
 
-.modalContent {
+.modal-content {
     background-color: #ffffff;
     padding: 30px;
     border-radius: 8px;
@@ -39,7 +39,7 @@ input {
     border-radius: 4px;
     box-sizing: border-box;
 }
-.openButton{
+.open-button{
    background-color: #007bff;
     color: white;
     padding: 10px;
@@ -47,7 +47,7 @@ input {
     border-radius: 5px;
     cursor: pointer; 
 }
-.submitButton {
+.submit-button {
     background-color: #007bff;
     color: white;
     padding: 10px;
@@ -57,6 +57,6 @@ input {
     width: 100%;
 }
 
-.submitButton:hover {
+.submit-button:hover {
     background-color: #0056b3;
 }

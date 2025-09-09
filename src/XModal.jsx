@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from "react";
-import style from "./XModal.module.css"
+import React, { useState } from "react";
+
 function XModal() {
     const [isModalOpen, setIsModalOpen] = useState(false);
     const [formData, setFormData] = useState({
@@ -24,7 +24,6 @@ function XModal() {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-
         const { username, email, phone, dob } = formData;
 
         if (!username.trim()) {
@@ -47,19 +46,19 @@ function XModal() {
             return;
         }
 
-        // Reset form and close modal on successful submission
+        // Reset form and close modal
         setFormData({ username: "", email: "", phone: "", dob: "" });
         closeModal();
     };
 
     return (
-        <div>
+        <div id="root">
             <h2>User Details Modal</h2>
-            <button onClick={openModal} className={style.openButton}>Open Form</button>
+            <button onClick={openModal} className="open-button">Open Form</button>
 
             {isModalOpen && (
-                <div className={style.modal} onClick={handleOutsideClick}>
-                    <div className={style.modalContent}>
+                <div className="modal" onClick={handleOutsideClick}>
+                    <div className="modal-content">
                         <h3>Fill Details</h3>
                         <form onSubmit={handleSubmit}>
                             <label>Username:</label>
@@ -98,7 +97,9 @@ function XModal() {
                                 required
                             />
 
-                            <button type="submit" className={style.submitButton}>Submit</button>
+                            <button type="submit" className="submit-button">
+                                Submit
+                            </button>
                         </form>
                     </div>
                 </div>
